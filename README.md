@@ -2,7 +2,7 @@
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> About Me</h2>
 
-<img align="right" src="./assets/jenny-elevator.png" width="22%" alt="Pixel art of Jenny looking up at the camera in an elevator">
+<img align="right" src="./assets/jenny-elevator.png" width="18%" alt="Pixel art of Jenny looking up at the camera in an elevator">
 
 <p align="right"><img src="./assets/hello-jenny.svg" width="190" alt="Hi, I’m Jenny!"></p>
 
