@@ -10,8 +10,6 @@
 
 <p align="right">I’m an IT student and a consistent President’s Lister. I love programming because I get to turn the ideas in my head into things I can actually use. Sometimes I build a tool to make an everyday task easier. Other times, I just want to see if I can build it.</p>
 
-<br clear="all">
-
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Connect</h2>
 
 <p align="center">
