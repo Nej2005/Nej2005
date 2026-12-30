@@ -1,11 +1,11 @@
-<a href="https://jenny-hernandez.vercel.app/"><img src="./assets/after-hours.png" width="100%" alt="Jenny Hernandez · Software Developer — a rainy night at a retro computer desk"></a>
+<a href="https://jenny-hernandez.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./assets/after-hours.png" width="100%" alt="Jenny Hernandez · Software Developer — a rainy night at a retro computer desk"></a>
 
 Hi, I’m **Jenny**, an IT student and software developer from Pasig, Philippines. I enjoy back-end development, and I like turning repetitive tasks into small tools I can use every day.
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Connect</h2>
 
 <p align="center">
-  <a href="https://jenny-hernandez.vercel.app/"><img src="./assets/portfolio.png" width="44" height="44" alt="Portfolio" title="Visit my portfolio"></a>
+  <a href="https://jenny-hernandez.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./assets/portfolio.png" width="44" height="44" alt="Portfolio" title="Visit my portfolio"></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/jenny-hernandez-ph/"><img src="./assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" title="Connect on LinkedIn"></a>
   &nbsp;
@@ -14,16 +14,46 @@ Hi, I’m **Jenny**, an IT student and software developer from Pasig, Philippine
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Tech Stack</h2>
 
-<p align="center">
-  <img src="./assets/icons/javascript.svg" width="42" height="42" alt="JavaScript" title="JavaScript">
-  <img src="./assets/icons/typescript.svg" width="42" height="42" alt="TypeScript" title="TypeScript">
-  <img src="./assets/icons/react.svg" width="42" height="42" alt="React" title="React">
-  <img src="./assets/icons/nodejs.svg" width="42" height="42" alt="Node.js" title="Node.js">
-  <img src="./assets/icons/python.svg" width="42" height="42" alt="Python" title="Python">
-  <img src="./assets/icons/rust.svg" width="42" height="42" alt="Rust" title="Rust">
-  <img src="./assets/icons/postgresql.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">
-  <img src="./assets/icons/docker.svg" width="42" height="42" alt="Docker" title="Docker">
-</p>
+<div align="center">
+<table align="center">
+  <tr>
+    <th scope="row" align="left">Languages</th>
+    <td align="center">
+      <img src="./assets/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
+      <img src="./assets/icons/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript">
+      <img src="./assets/icons/python.svg" width="36" height="36" alt="Python" title="Python">
+      <img src="./assets/icons/rust.svg" width="36" height="36" alt="Rust" title="Rust">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Frontend</th>
+    <td align="center">
+      <img src="./assets/icons/react.svg" width="36" height="36" alt="React" title="React">
+      <img src="./assets/icons/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js">
+      <img src="./assets/icons/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS">
+      <img src="./assets/icons/vite.svg" width="36" height="36" alt="Vite" title="Vite">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Backend</th>
+    <td align="center">
+      <img src="./assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">
+      <img src="./assets/icons/expressjs.svg" width="36" height="36" alt="Express" title="Express">
+      <img src="./assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
+      <img src="./assets/icons/supabase.svg" width="36" height="36" alt="Supabase" title="Supabase">
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left">Tools</th>
+    <td align="center">
+      <img src="./assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
+      <img src="./assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">
+      <img src="./assets/icons/vscode.svg" width="36" height="36" alt="VS Code" title="VS Code">
+      <img src="./assets/icons/figma.svg" width="36" height="36" alt="Figma" title="Figma">
+    </td>
+  </tr>
+</table>
+</div>
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Selected Projects</h2>
 
