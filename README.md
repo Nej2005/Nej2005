@@ -14,45 +14,37 @@ Hi, I’m **Jenny**, an IT student and software developer from Pasig, Philippine
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Tech Stack</h2>
 
+<p align="center">
+  <img src="./assets/icons/javascript.svg" width="44" height="44" title="JavaScript" alt="JavaScript"> <img src="./assets/icons/typescript.svg" width="44" height="44" title="TypeScript" alt="TypeScript">  &nbsp;&nbsp; <img src="./assets/icons/react.svg" width="44" height="44" title="React" alt="React"> <img src="./assets/icons/nextjs.svg" width="44" height="44" title="Next.js" alt="Next.js"><br>
+  <img src="./assets/icons/python.svg" width="44" height="44" title="Python" alt="Python"> <img src="./assets/icons/rust.svg" width="44" height="44" title="Rust" alt="Rust">  &nbsp;&nbsp; <img src="./assets/icons/tailwindcss.svg" width="44" height="44" title="Tailwind CSS" alt="Tailwind CSS"> <img src="./assets/icons/vite.svg" width="44" height="44" title="Vite" alt="Vite">
+</p>
+
+<p align="center">
+  <img src="./assets/icons/nodejs.svg" width="44" height="44" title="Node.js" alt="Node.js"> <img src="./assets/icons/expressjs.svg" width="44" height="44" title="Express" alt="Express">  &nbsp;&nbsp; <img src="./assets/icons/git.svg" width="44" height="44" title="Git" alt="Git"> <img src="./assets/icons/docker.svg" width="44" height="44" title="Docker" alt="Docker"><br>
+  <img src="./assets/icons/postgresql.svg" width="44" height="44" title="PostgreSQL" alt="PostgreSQL"> <img src="./assets/icons/supabase.svg" width="44" height="44" title="Supabase" alt="Supabase">  &nbsp;&nbsp; <img src="./assets/icons/vscode.svg" width="44" height="44" title="VS Code" alt="VS Code"> <img src="./assets/icons/figma.svg" width="44" height="44" title="Figma" alt="Figma">
+</p>
+
 <div align="center">
-<table align="center">
-  <tr>
-    <th scope="row" align="left">Languages</th>
-    <td align="center">
-      <img src="./assets/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
-      <img src="./assets/icons/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript">
-      <img src="./assets/icons/python.svg" width="36" height="36" alt="Python" title="Python">
-      <img src="./assets/icons/rust.svg" width="36" height="36" alt="Rust" title="Rust">
-    </td>
-  </tr>
-  <tr>
-    <th scope="row" align="left">Frontend</th>
-    <td align="center">
-      <img src="./assets/icons/react.svg" width="36" height="36" alt="React" title="React">
-      <img src="./assets/icons/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js">
-      <img src="./assets/icons/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS">
-      <img src="./assets/icons/vite.svg" width="36" height="36" alt="Vite" title="Vite">
-    </td>
-  </tr>
-  <tr>
-    <th scope="row" align="left">Backend</th>
-    <td align="center">
-      <img src="./assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">
-      <img src="./assets/icons/expressjs.svg" width="36" height="36" alt="Express" title="Express">
-      <img src="./assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
-      <img src="./assets/icons/supabase.svg" width="36" height="36" alt="Supabase" title="Supabase">
-    </td>
-  </tr>
-  <tr>
-    <th scope="row" align="left">Tools</th>
-    <td align="center">
-      <img src="./assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
-      <img src="./assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">
-      <img src="./assets/icons/vscode.svg" width="36" height="36" alt="VS Code" title="VS Code">
-      <img src="./assets/icons/figma.svg" width="36" height="36" alt="Figma" title="Figma">
-    </td>
-  </tr>
-</table>
+<details>
+<summary><strong>+24</strong></summary>
+<br>
+
+<p align="center">
+  <img src="./assets/icons/java.svg" width="44" height="44" title="Java" alt="Java"> <img src="./assets/icons/php.svg" width="44" height="44" title="PHP" alt="PHP">  &nbsp;&nbsp; <img src="./assets/icons/html.svg" width="44" height="44" title="HTML5" alt="HTML5"> <img src="./assets/icons/css.svg" width="44" height="44" title="CSS3" alt="CSS3"><br>
+  <img src="./assets/icons/electron.svg" width="44" height="44" title="Electron" alt="Electron"> <img src="./assets/icons/windows.svg" width="44" height="44" title="Win32 API" alt="Win32 API">  &nbsp;&nbsp; <img src="./assets/icons/chrome.svg" width="44" height="44" title="Chrome Extension API" alt="Chrome Extension API"> <img src="./assets/icons/spring.svg" width="44" height="44" title="Spring Boot" alt="Spring Boot">
+</p>
+
+<p align="center">
+  <img src="./assets/icons/mysql.svg" width="44" height="44" title="MySQL" alt="MySQL"> <img src="./assets/icons/sqlite.svg" width="44" height="44" title="SQLite" alt="SQLite">  &nbsp;&nbsp; <img src="./assets/icons/github.svg" width="44" height="44" title="GitHub" alt="GitHub"> <img src="./assets/icons/herdr.svg" width="44" height="44" title="HERDR" alt="HERDR"><br>
+  <img src="./assets/icons/googlegemini.svg" width="44" height="44" title="Gemini API" alt="Gemini API"> <img src="./assets/icons/groq.svg" width="44" height="44" title="Groq AI" alt="Groq AI">  &nbsp;&nbsp; <img src="./assets/icons/codex.svg" width="44" height="44" title="Codex" alt="Codex"> <img src="./assets/icons/claudecode.svg" width="44" height="44" title="Claude Code" alt="Claude Code">
+</p>
+
+<p align="center">
+  <img src="./assets/icons/forest.svg" width="44" height="44" title="Random Forest" alt="Random Forest"> <img src="./assets/icons/nocobase.svg" width="44" height="44" title="NocoBase" alt="NocoBase">  &nbsp;&nbsp; <img src="./assets/icons/userscripts.svg" width="44" height="44" title="Userscripts" alt="Userscripts"> <img src="./assets/icons/browserautomation.svg" width="44" height="44" title="Browser Automation" alt="Browser Automation"><br>
+  <img src="./assets/icons/canva.svg" width="44" height="44" title="Canva" alt="Canva"> <img src="./assets/icons/diagramsdotnet.svg" width="44" height="44" title="Draw.io" alt="Draw.io">  &nbsp;&nbsp; <img src="./assets/icons/notion.svg" width="44" height="44" title="Notion" alt="Notion"> <img src="./assets/icons/discord.svg" width="44" height="44" title="Discord" alt="Discord">
+</p>
+
+</details>
 </div>
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Selected Projects</h2>
