@@ -1,27 +1,31 @@
 <a href="https://jenny-hernandez.vercel.app/"><img src="./assets/after-hours.png" width="100%" alt="Jenny Hernandez · Software Developer — a rainy night at a retro computer desk"></a>
 
-<p align="center">
-  <a href="https://jenny-hernandez.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/jenny-hernandez-ph/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:jennypatanag@gmail.com">Email</a>
-</p>
-
 Hi, I’m **Jenny**, an IT student and software developer from Pasig, Philippines. I enjoy back-end development, and I like turning repetitive tasks into small tools I can use every day.
 
-### Tech stack
+<h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Connect</h2>
 
-<p>
-  <img src="./assets/keys/javascript.svg" alt="JavaScript" height="32">
-  <img src="./assets/keys/typescript.svg" alt="TypeScript" height="32">
-  <img src="./assets/keys/react.svg" alt="React" height="32">
-  <img src="./assets/keys/nodejs.svg" alt="Node.js" height="32">
-  <img src="./assets/keys/python.svg" alt="Python" height="32">
-  <img src="./assets/keys/rust.svg" alt="Rust" height="32">
-  <img src="./assets/keys/postgresql.svg" alt="PostgreSQL" height="32">
-  <img src="./assets/keys/docker.svg" alt="Docker" height="32">
+<p align="center">
+  <a href="https://jenny-hernandez.vercel.app/"><img src="./assets/portfolio.png" width="44" height="44" alt="Portfolio" title="Visit my portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/jenny-hernandez-ph/"><img src="./assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" title="Connect on LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:jennypatanag@gmail.com"><img src="./assets/icons/gmail.svg" width="44" height="44" alt="Email" title="Email me"></a>
 </p>
 
-### Selected projects
+<h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Tech Stack</h2>
+
+<p align="center">
+  <img src="./assets/icons/javascript.svg" width="42" height="42" alt="JavaScript" title="JavaScript">
+  <img src="./assets/icons/typescript.svg" width="42" height="42" alt="TypeScript" title="TypeScript">
+  <img src="./assets/icons/react.svg" width="42" height="42" alt="React" title="React">
+  <img src="./assets/icons/nodejs.svg" width="42" height="42" alt="Node.js" title="Node.js">
+  <img src="./assets/icons/python.svg" width="42" height="42" alt="Python" title="Python">
+  <img src="./assets/icons/rust.svg" width="42" height="42" alt="Rust" title="Rust">
+  <img src="./assets/icons/postgresql.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">
+  <img src="./assets/icons/docker.svg" width="42" height="42" alt="Docker" title="Docker">
+</p>
+
+<h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Selected Projects</h2>
 
 <p><img src="./assets/monitor.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Nej2005/Ban-Tray"><strong>Ban-Tray</strong></a> &nbsp;·&nbsp; Check AI usage limits and reset times from the Windows system tray.</p>
 
