@@ -2,13 +2,13 @@
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> About Me</h2>
 
-<img align="right" src="./assets/jenny-elevator.png" width="26%" alt="Pixel art of Jenny looking up at the camera in an elevator">
+<img align="right" src="./assets/jenny-elevator.png" width="22%" alt="Pixel art of Jenny looking up at the camera in an elevator">
 
-Hi, I’m **Jenny**! I’m an IT student and I currently work as a **Team Lead Developer**.
+<p align="right"><img src="./assets/hello-jenny.svg" width="190" alt="Hi, I’m Jenny!"></p>
 
-I enjoy building tools that make everyday tasks easier. When I catch myself doing the same thing over and over, I start thinking about how I could automate it.
+<p align="right"><strong>Team Lead Developer</strong></p>
 
-My main interests are back-end development and browser automation. I built [KUSA](https://github.com/Nej2005/KUSA) so I could fill out forms without typing the same details every time.
+<p align="right">I’m an IT student and a consistent President’s Lister. I love programming because I get to turn the ideas in my head into things I can actually use. Sometimes I build a tool to make an everyday task easier. Other times, I just want to see if I can build it.</p>
 
 <br clear="all">
 
