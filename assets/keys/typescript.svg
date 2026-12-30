@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="32" viewBox="0 0 108 32">
+<title>TypeScript</title>
+<g shape-rendering="crispEdges">
+<rect x="1" y="2" width="106" height="28" rx="4" fill="#524a41"/>
+<rect x="2" y="1" width="104" height="27" rx="3" fill="#a69b84"/>
+<rect x="3" y="1" width="102" height="23" rx="3" fill="#fff4d9"/>
+<rect x="4" y="3" width="100" height="21" rx="2" fill="#e9dec4"/>
+<rect x="9" y="10" width="8" height="8" fill="#62594c"/>
+<rect x="10" y="11" width="6" height="6" fill="#88a7c7"/>
+</g><text x="22" y="18" fill="#332f29" font-family="monospace" font-weight="bold" font-size="13">TypeScript</text></svg>
