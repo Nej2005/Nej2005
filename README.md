@@ -1,6 +1,16 @@
 <a href="https://jenny-hernandez.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./assets/after-hours.png" width="100%" alt="Jenny Hernandez · Software Developer — a rainy night at a retro computer desk"></a>
 
-Hi, I’m **Jenny**, an IT student and software developer from Pasig, Philippines. I enjoy back-end development, and I like turning repetitive tasks into small tools I can use every day.
+<h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> About Me</h2>
+
+<img align="right" src="./assets/jenny-retro.png" width="26%" alt="Retro low-poly portrait of Jenny wearing glasses">
+
+Hi, I’m **Jenny**! I’m an IT student and I currently work as a **Team Lead Developer**.
+
+I enjoy building tools that make everyday tasks easier. When I catch myself doing the same thing over and over, I start thinking about how I could automate it.
+
+My main interests are back-end development and browser automation. I built [KUSA](https://github.com/Nej2005/KUSA) so I could fill out forms without typing the same details every time.
+
+<br clear="all">
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> Connect</h2>
 
