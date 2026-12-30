@@ -2,7 +2,7 @@
 
 <h2 align="center"><img src="./assets/cursor.svg" width="16" height="16" alt=""> About Me</h2>
 
-<img align="right" src="./assets/jenny-retro.png" width="26%" alt="Retro low-poly portrait of Jenny wearing glasses">
+<img align="right" src="./assets/jenny-elevator.png" width="26%" alt="Pixel art of Jenny looking up at the camera in an elevator">
 
 Hi, I’m **Jenny**! I’m an IT student and I currently work as a **Team Lead Developer**.
 
